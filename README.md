@@ -1,3 +1,2 @@
 ## Hi there 👋
-- 🔭 I’m currently working on demand forecasting of energy grids,
-- 🌱 I’m currently learning digital services for the underserved population
+- I’m working on all things Machine Learning, and like to combine those methods with geospatial data.
